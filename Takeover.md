@@ -57,4 +57,5 @@ The important field for this room is **SAN(Subject Alternative Name)** also show
 The hidden domain which could not be found is magically present in the Certifiacte.
 
 The certificate revealed the hidden subdomains. why this may happen is, instead of giving unique certificate for each domain or subdomains , the company will assign same certificate for multiple subdomains and this is normal. But sometimes developers include the secret information in the certificate like hostname or secret subdoamin in this machine.
+
 This Infomration gathering may help to find the actual misconfigurations.
