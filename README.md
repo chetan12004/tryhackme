@@ -6,5 +6,5 @@ My notes and findings from TryHackMe machines.
 | # | Machine | Difficulty | OS | Writeup |
 |---|---------|-----------|----|---------|
 | 1 | Takeover | Easy | Linux | [Link](Takeover.md) |
-| 2 | Machine Name | Easy | Windows | [Link] |
+| 2 | Corridor | Easy | Linux | [Link](Corridor.md) |
 
